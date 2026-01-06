@@ -260,7 +260,7 @@ impl VaneSwarmServer {
         }
     }
     pub async fn handle_sender_request(&mut self, address: String, data: Data) -> Result<()> {
-        info!("Received sender request from address: {}", address);
+        info!("Received sender request from adress: {}", address);
         let received_event = BackendEvent::SenderRequestReceived {
             address: address.clone(),
             data: data.clone(),
